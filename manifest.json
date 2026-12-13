@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "QRForge — Instant Offline Permanent QR",
+  "short_name": "QRForge",
+  "version": "1.0.0",
+  "description": "Turn any tab URL or text into a permanent, scannable static QR code in <10ms. 100% offline, zero tracking, SVG & 1024px PNG export.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_title": "QRForge — Instant Offline QR",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
